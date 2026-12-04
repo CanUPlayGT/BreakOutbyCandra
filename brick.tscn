@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://cksmlp2fiwsxx"]
+
+[ext_resource type="Script" uid="uid://d1717k74u5883" path="res://brick.gd" id="1_5p85m"]
+[ext_resource type="Texture2D" uid="uid://ct3xpcmkyo1ly" path="res://images/Official_unity_logo.png" id="1_awxk8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_mc77t"]
+size = Vector2(127.78125, 46.5)
+
+[node name="Brick" type="StaticBody2D" unique_id=1902939676]
+script = ExtResource("1_5p85m")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=1082073855]
+position = Vector2(63.904663, 23.244457)
+shape = SubResource("RectangleShape2D_mc77t")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=824435661]
+position = Vector2(63.890625, 23.265625)
+scale = Vector2(0.189, 0.189)
+texture = ExtResource("1_awxk8")
