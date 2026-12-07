@@ -10,6 +10,7 @@
 [ext_resource type="Script" uid="uid://cml4r1p8sefhh" path="res://label.gd" id="8_074og"]
 [ext_resource type="AudioStream" uid="uid://cb03co0ontnch" path="res://sounds/puyopuyomegafan1234-winner-game-sound-404167.mp3" id="9_cegan"]
 [ext_resource type="Script" uid="uid://76im5d1qbswb" path="res://score.gd" id="10_82xsv"]
+[ext_resource type="Script" uid="uid://bakcvjc7d3wh4" path="res://button.gd" id="11_dg77c"]
 [ext_resource type="AudioStream" uid="uid://bvk65l0ndxdkn" path="res://sounds/xtremefreddy-game-music-loop-1-143979.mp3" id="11_getpj"]
 
 [sub_resource type="WorldBoundaryShape2D" id="WorldBoundaryShape2D_mc77t"]
@@ -151,6 +152,15 @@ theme_override_font_sizes/font_size = 48
 text = "Score 0"
 script = ExtResource("10_82xsv")
 
+[node name="Button" type="Button" parent="CanvasLayer" unique_id=753151862]
+offset_left = 1157.0
+offset_top = 440.0
+offset_right = 1270.0
+offset_bottom = 506.0
+text = "Fullscreen
+"
+script = ExtResource("11_dg77c")
+
 [node name="GameMusicLoop" type="AudioStreamPlayer" parent="." unique_id=259947649]
 stream = ExtResource("11_getpj")
 autoplay = true
@@ -161,3 +171,4 @@ parameters/looping = true
 [connection signal="brick_hit" from="Ball" to="CanvasLayer/Score" method="_on_ball_brick_hit"]
 [connection signal="game_over" from="Ball" to="CanvasLayer/Label" method="_on_ball_game_over"]
 [connection signal="game_end" from="CanvasLayer/Score" to="CanvasLayer/Label" method="_on_score_game_end"]
+[connection signal="pressed" from="CanvasLayer/Button" to="CanvasLayer/Button" method="_on_fullscreen_button_pressed"]
